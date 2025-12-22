@@ -10,7 +10,7 @@ public class DatabaseConfig {
 		String dbURL="jdbc:mysql://localhost:3306/studyeasy?useSSL=false";
 		//Database name to access
 		String dbUsername="root";
-		String dbPassword="Gulla1908";
+		String dbPassword="";
 		Connection con=null;
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");
